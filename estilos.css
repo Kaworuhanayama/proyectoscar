@@ -1,0 +1,39 @@
+h1{
+font-size: 80px;    
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(0, 0, 0);
+}
+
+nav ul{ /*diseño del fondo de la lista */
+    list-style: none;
+    justify-content: center;
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;/*cambiar tipo de letra*/
+    font-size: 30px;/*aumentar tamaño*/
+    padding: 20px;
+    background: linear-gradient(to right,pink, rgba(203, 203, 255, 0.623), pink);/*degradados*/
+}
+nav li a{ /*diseño de la letra*/
+    background-color: rgba(51, 255, 204, 0.418);
+    padding: 10px; /*para ponerle un cuadro al texto*/
+    border-radius: 45px; /*redondea el cuadro*/
+    text-decoration: none; /*para eliminar la lineas de las palabras*/
+    margin: 75px;
+}
+nav li a:hover{ 
+    color: rgb(255, 77, 187);
+    box-shadow:  10px 10px 10px hwb(0 64% 1%);
+}
+body{
+    background-image: url(istockphoto-176857512-612x612..-fotor-enhance-20250429231906-fotor-enhance-2025051519131.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.formulario{
+    padding: 10px;
+    font-size: 26px;
+    list-style: none;
+    color: black;
+}
